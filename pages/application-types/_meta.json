@@ -1,0 +1,7 @@
+{
+  "index": "概要",
+  "execution-environment": "実行環境による分類",
+  "service-models": "提供形態（SaaS/PaaS等）",
+  "architecture-patterns": "アーキテクチャパターン",
+  "quick-start-matrix": "開発速度重視マトリックス"
+}

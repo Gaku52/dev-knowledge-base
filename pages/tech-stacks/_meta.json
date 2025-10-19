@@ -1,0 +1,9 @@
+{
+  "index": "概要",
+  "frontend": "フロントエンド",
+  "backend": "バックエンド",
+  "mobile": "モバイル",
+  "desktop": "デスクトップ",
+  "database": "データベース",
+  "devops": "DevOps・インフラ"
+}

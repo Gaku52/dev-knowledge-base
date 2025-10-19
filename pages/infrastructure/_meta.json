@@ -1,0 +1,9 @@
+{
+  "index": "概要",
+  "cloud-providers": "クラウドプロバイダー",
+  "on-premise": "オンプレミス設計",
+  "hybrid-cloud": "ハイブリッドクラウド",
+  "container-orchestration": "コンテナオーケストレーション",
+  "monitoring": "監視・ログ管理",
+  "disaster-recovery": "災害復旧・BCP"
+}
